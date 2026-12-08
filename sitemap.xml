@@ -3,13 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://www.tushar-sharma.in/</loc>
-        <lastmod>2026-11-23</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
-            <image:loc>https://www.tushar-sharma.in/assets/profile_photo_0.png</image:loc>
-            <image:title>Tushar Sharma - 90's Retro CRT TV Portfolio</image:title>
-            <image:caption>Electronics and Communication Engineering developer portfolio styled as an authentic 90's vintage television.</image:caption>
+            <image:loc>https://www.tushar-sharma.in/assets/og-image.png</image:loc>
+            <image:title>Tushar Sharma - Best ECE Student Portfolio &amp; 90's Retro CRT TV</image:title>
+            <image:caption>Electronics and Communication Engineering student portfolio styled as an authentic 90's vintage CRT television.</image:caption>
         </image:image>
     </url>
 </urlset>
