@@ -247,8 +247,8 @@ window.PORTFOLIO_DATA = {
         phoneRaw: "+916367520514",
         linkedin: "https://www.linkedin.com/in/tusharsharma04",
         linkedinDisplay: "linkedin.com/in/tusharsharma04",
-        website: "https://www.tushar-sharma.in",
-        websiteDisplay: "www.tushar-sharma.in",
+        website: "https://tushar-sharma.in",
+        websiteDisplay: "tushar-sharma.in",
         location: "Jaipur, Rajasthan, India",
         callsign: "VU2-TS-JAIPUR",
         frequency: "145.500 MHz (VHF FM Amateur Band)"

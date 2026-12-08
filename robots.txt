@@ -1,5 +1,5 @@
 # Robots.txt for Tushar Sharma's Retro TV Portfolio
-# https://www.tushar-sharma.in/
+# https://tushar-sharma.in/
 
 User-agent: *
 Allow: /
@@ -7,4 +7,4 @@ Allow: /assets/
 Allow: /js/
 
 # XML Sitemap
-Sitemap: https://www.tushar-sharma.in/sitemap.xml
+Sitemap: https://tushar-sharma.in/sitemap.xml
