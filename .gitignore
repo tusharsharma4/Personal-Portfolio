@@ -32,4 +32,5 @@ dist/
 build/
 .cache/
 tmp/
-assets/
+assets/*
+!assets/profile_photo_anime.jpg
