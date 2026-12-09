@@ -692,6 +692,43 @@
             cursor: pointer;
         }
 
+        .standby-power-prompt {
+            position: relative;
+            z-index: 3;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 12px;
+            margin-bottom: 4px;
+            border-radius: 2px;
+            background: rgba(12, 10, 8, 0.78);
+            border: 1px solid rgba(244, 196, 104, 0.35);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.75);
+            color: #f4c468;
+            text-shadow: 0 0 6px rgba(244, 196, 104, 0.45);
+            font-family: 'VT323', 'Share Tech Mono', monospace;
+            font-size: clamp(14px, 1.8vw, 18px);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        .standby-power-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #ff453a;
+            box-shadow: 0 0 6px #ff453a;
+            animation: standbyPulse 1.6s ease-in-out infinite;
+            flex-shrink: 0;
+        }
+
+        @keyframes standbyPulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.35; }
+        }
+
         .standby-screen.hidden-screen {
             opacity: 0;
             pointer-events: none !important;
@@ -2699,9 +2736,13 @@
                         </div>
                     </div>
 
-                    <!-- 1. STANDBY / OFF SCREEN (Interactive 3D Crimson Eye ASCII Animation) -->
+                    <!-- 1. STANDBY / OFF SCREEN (Interactive ASCII Portrait Animation) -->
                     <div class="standby-screen" id="standby-screen">
-                        <canvas id="standby-ascii-canvas" aria-label="Interactive 3D Crimson Eye ASCII animation"></canvas>
+                        <canvas id="standby-ascii-canvas" aria-label="Interactive ASCII portrait animation"></canvas>
+                        <div class="standby-power-prompt">
+                            <span class="standby-power-dot" aria-hidden="true"></span>
+                            <span>PRESS POWER TO START</span>
+                        </div>
                     </div>
 
                     <!-- 2. POWERED ON CRT DISPLAY -->
